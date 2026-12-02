@@ -1,9 +1,9 @@
 {
     "latest": {
-        "version": "1.5.8.4",
-        "tag": "v1.5.8.4",
-        "release_date": "2026-11-26",
-        "changelog": "• 向导第 4 步新增「🎯 点击检测」：读取当前站点判断依据里已验证的「图片是否加载」元素，在改卷网页上确认作答图片元素存在且可见后，一次性为本卷所有题目写入元素定位（imageBinding）。之后截图按元素精确截取整张作答图，不再退化成整页截图、也不会把周围内容截进来。\n• 检测不通过会直接提示原因（站点未打开 / 没有已验证元素 / 元素不存在 / 元素不可见），不影响原有截图流程\n• 同一站点页面结构一致，整卷一次检测即可覆盖所有题目\n• 依赖判断依据中已录制并验证的 `image_loaded` 规则；未录制时请先在判断依据里补充"
+        "version": "1.6.0",
+        "tag": "v1.6.0",
+        "release_date": "2026-12-02",
+        "changelog": "• 判断依据只保留手动预录：移除 AI 全自动录制整套流程（任务入口、后台调度、面板按钮），录制所见即所得。运行时严格只认「已录制且已验证」的元素，缺录直接提示，不猜元素、不内置兜底。\n• 确认弹窗可以只录「确定」按钮：按钮可见即代表弹窗出现，不必先框容器；原「容器 + 按钮」或「只录容器」的配置继续可用。\n• 切换改分模式后立即处理弹窗：点完模式按钮马上检查是否弹出确认框，有就点掉（可连点多层），没有再继续，不再依赖固定等待。\n• 新增判断依据「显示 0.5 分（是否已勾选）」：打含 0.5 的分数前先确认该开关已勾选，未勾则自动补勾并复读确认；仍勾不上就不输入、不提交，停在原地并写日志。\n• 向导步骤进度条：截图（第 4 步）、一键收集 + 预批改（第 5 步）、自动回写均显示实时进度（已完成 / 总数）。"
     },
     "history": {
         "v1.0.3": {
@@ -609,6 +609,50 @@
                     "tag": "v1.5.8.4",
                     "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.5.8.4/config-1.5.8.4.zip",
                     "size": 3351
+                }
+            }
+        },
+        "v1.5.8.5": {
+            "files": {
+                "app": {
+                    "filename": "app-core-1.5.8.5.zip",
+                    "tag": "v1.5.8.5",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.5.8.5/app-core-1.5.8.5.zip",
+                    "size": 15146243
+                },
+                "runtime": {
+                    "filename": "runtime-static-1.5.8.zip",
+                    "tag": "v1.5.8",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.5.8/runtime-static-1.5.8.zip",
+                    "size": 337059123
+                },
+                "config": {
+                    "filename": "config-1.5.8.5.zip",
+                    "tag": "v1.5.8.5",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.5.8.5/config-1.5.8.5.zip",
+                    "size": 3351
+                }
+            }
+        },
+        "v1.6.0": {
+            "files": {
+                "app": {
+                    "filename": "app-core-1.6.0.zip",
+                    "tag": "v1.6.0",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.0/app-core-1.6.0.zip",
+                    "size": 15260294
+                },
+                "runtime": {
+                    "filename": "runtime-static-1.5.8.zip",
+                    "tag": "v1.5.8",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.5.8/runtime-static-1.5.8.zip",
+                    "size": 337059123
+                },
+                "config": {
+                    "filename": "config-1.6.0.zip",
+                    "tag": "v1.6.0",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.0/config-1.6.0.zip",
+                    "size": 3959
                 }
             }
         }
