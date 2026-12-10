@@ -1,9 +1,9 @@
 {
     "latest": {
-        "version": "1.6.1",
-        "tag": "v1.6.1",
+        "version": "1.6.1.2",
+        "tag": "v1.6.1.2",
         "release_date": "2026-12-10",
-        "changelog": "• 结果检查页一键批量操作：新增「🚀 一键全部预检查」与「🚀 一键全部回写」，逐题串行执行；批量回写只在开头弹一次对位确认，中间各题不再逐个弹窗（题组错位拦截保留，错位题自动跳过并汇总完成数）。\n• 批改操作页快速勾选：「批改任务」区顶部新增「全部收集答案 / 全部直接评分 / 全部收集手改痕迹」三个批量勾选按钮，勾选环节零拦截；就绪检查统一挪到「开始操作」——点开始时汇总通知未就绪题（题名＋缺什么），补齐前不启动。\n• 同图多题「并入上一题」合并：合并弹窗定稿为左右两栏连线——左栏窄目标列，右栏识别题勾选＋连线一体、子题行内展开、支持「新题追加」。\n• 裁剪改八角把手选框：选框打开即显示，拖角/拖边调大小、拖框体移动，所见即所选。"
+        "changelog": ""
     },
     "history": {
         "v1.0.3": {
@@ -721,6 +721,29 @@
                     "size": 3959
                 }
             }
+        },
+        "v1.6.1.2": {
+            "files": {
+                "app": {
+                    "filename": "app-core-1.6.1.2.zip",
+                    "tag": "v1.6.1.2",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.1.2/app-core-1.6.1.2.zip",
+                    "size": 15451985
+                },
+                "runtime": {
+                    "filename": "runtime-static-1.5.8.zip",
+                    "tag": "v1.5.8",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.5.8/runtime-static-1.5.8.zip",
+                    "size": 337059123
+                },
+                "config": {
+                    "filename": "config-1.6.1.2.zip",
+                    "tag": "v1.6.1.2",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.1.2/config-1.6.1.2.zip",
+                    "size": 3959
+                }
+            },
+            "installed": {}
         }
     },
     "stable_versions": [
