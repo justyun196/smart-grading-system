@@ -709,10 +709,10 @@
                     "size": 15451985
                 },
                 "runtime": {
-                    "filename": "runtime-static-1.6.1.zip",
-                    "tag": "v1.6.1",
-                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.1/runtime-static-1.6.1.zip",
-                    "size": 337049415
+                    "filename": "runtime-static-1.5.8.zip",
+                    "tag": "v1.5.8",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.5.8/runtime-static-1.5.8.zip",
+                    "size": 337059123
                 },
                 "config": {
                     "filename": "config-1.6.1.zip",
