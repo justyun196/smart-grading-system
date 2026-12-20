@@ -116,7 +116,7 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
       <a class="btn ghost" href="#down">看看它怎么工作 ↓</a>
     </div>
     <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center;">
-      <div class="ver">🚀 最新版本：v1.6.1 | 2026年12月10日发布</div>
+      <div class="ver">🚀 最新版本：v1.6.3 | 2026年12月20日发布</div>
       <div class="ver" style="color:#15803d;border-color:#86efac;background:#f0fff4;">🛡 稳定版本：v1.6.0.2 · 推荐正式使用</div>
     </div>
     <div id="down"></div>
@@ -205,7 +205,7 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
         <small>🛡 追求稳妥可先用页面顶部标注的稳定版；安装包分两种：最新版安装器（跟随更新）/ 稳定版安装器（自选版本、装好不更新）</small>
       </div>
             <div class="dl-btns" data-dl-buttons="1" style="display:flex;flex-direction:column;gap:12px;align-items:stretch;min-width:240px;">
-        <a class="btn" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/%E4%BA%91%E4%B8%8A%E6%89%B9%E9%98%85%E5%AE%89%E8%A3%85%E5%99%A8.exe" target="_blank">⬇ 下载最新版 v1.6.1</a>
+        <a class="btn" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/%E4%BA%91%E4%B8%8A%E6%89%B9%E9%98%85%E5%AE%89%E8%A3%85%E5%99%A8.exe" target="_blank">⬇ 下载最新版 v1.6.3</a>
         <a class="btn ghost" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/yunshang-stable-installer.exe" target="_blank" style="color:#15803d;border-color:#86efac;background:#f0fff4;">🛡 下载稳定版安装器（可选 v1.6.0.2 / v1.5.8.5 / v1.5.8.3 / v1.5.6）</a>
       </div>
       
@@ -250,15 +250,14 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
       <h2>版本更新</h2>
     </div>
     <div class="cl-card">
-                                                                                                                                                                                                      <h3>📝 更新日志 v1.6.1 (2026-12-10)</h3>
-            <p>• 根治多题自动批改大面积漏收答案：滚动批数闸门提前放行、全程静默无报错（13题18人/16题27人图片从未进入识别请求），已改为等满整批再放行，批次作废不再静默</p>
-            <p>• 结果检查页新增「一键全部预检查」「一键全部回写」：开头确认一次，中间不弹窗，错位题自动跳过并汇总</p>
-            <p>• 批改操作页快速勾选：全部收集答案/直接评分/收集手改痕迹三按钮，就绪检查统一在「开始操作」</p>
-            <p>• 回写提速：固定等待改条件轮询，每份省1~2秒，49人一轮省1~2分钟</p>
-            <p>• 同图多题「并入上一题」：合并弹窗左右两栏连线定稿</p>
-            <p>• 裁剪改八角把手选框：拖角/边调大小、拖框体移动</p>
-            <p>• max_tokens 超模型上限自动降档重试；主观题取消强制深度思考（API管理统一控制）</p>
-            <p>• 本版含 py 改动需重新打包；发布版关闭浏览器调试；v1.6.0.2 归入稳定版推荐</p>
+                                                                                                                                                                                                                  <h3>📝 更新日志 v1.6.3 (2026-12-20)</h3>
+            <p>• 启动器秒启 + 软件内一键更新（本版重点）：双击桌面图标不再弹「检查更新」窗口，直接进入软件；有新版本时右上角 🔔 弹通知，点「⬆️ 立即更新」自动完成下载、安装并重启（旧版需退出软件重开启动器更新，且每次启动都要等检查）。本版是过渡：老用户更新到本版后，旧启动器被替换为秒启版。</p>
+            <p>• AI 识别的评分标准从「模板空话」变「能看出答案」（本版重点）：计算题/作图题识别出的采分点不再是「公式正确、代入数据、结果正确」这类套话，而是该题的具体内容（如「写出公式 W=Fs 得5分」「代入 F=200N、s=10m 得3分」「算得 W=2000J 且带单位 得2分」）；题目管理里按点空的答案栏直接显示真实最终答案；判分时 AI 能同时拿到题干、真实答案与具体采分点（此前题干从未喂给判分）。已识别过的老题目也立即受益。</p>
+            <p>• 账号三态与档位显示：账号面板顶部与概览页显示当前档位（专业版绿 / 测试版蓝 / 体验版灰）；费用说明页按档位切换文案。</p>
+            <p>• 体验版额度：多题批改最多 1 道题（添加/发送/合并三处卡点，其余流程与学生数不限）；单题批改每次点击最多连批 10 张后自动暂停（再点一次「批改」继续，不拦截）；专业版与测试版均不受限。</p>
+            <p>• 整卷方案（新截图方式）：逐学生抓整卷页 → 题区标定弹窗（整页框内点空，Q1/Q2… 红标）→ 自动裁剪分配到各题 → 自动串收集流程；标定不跳视图、进度在按钮下方、复核切片与按题方案同一套算法。</p>
+            <p>• 判断依据 / 操作录制增强：按键改点选（→/←/Enter 面板）；新增「获取图片」「回写分数」「上一张」「提交」等动作卡并接入多题/单题批改闭环；试运行不再追问无关动作的测试分数；自动回写前可选批改模式。</p>
+            <p>• 远程与账号：远程控制改为小程序发起、电脑端响应；未开远程时程序完全不联网；开关状态记本机；退出登录立即撤销授权。</p>
         </div>
   </div>
 </section>
