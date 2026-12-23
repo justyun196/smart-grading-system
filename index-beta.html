@@ -116,7 +116,7 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
       <a class="btn ghost" href="#down">看看它怎么工作 ↓</a>
     </div>
     <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center;">
-      <div class="ver">🚀 最新版本：v0.0.1.2 | 2026年12月23日发布</div>
+      <div class="ver">🚀 最新版本：v0.0.1.3 | 2026年12月23日发布</div>
       <div class="ver" style="color:#7c3aed;border-color:#c4b5fd;background:#f5f3ff;">🧪 内测版 · Beta</div>
     </div>
     <div id="down"></div>
@@ -167,7 +167,7 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
         <small>🧪 最新版安装器：桌面图标直接打开主程序，发现新版本自动更新；稳定版安装器：只装稳定版、不随最新版自动更新</small>
       </div>
             <div class="dl-btns" data-dl-buttons="1" style="display:flex;flex-direction:column;gap:12px;align-items:stretch;min-width:240px;">
-        <a class="btn" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/yunshang-beta-installer.exe" target="blank" data-beta-download="1">⬇ 下载最新版 v0.0.1.2（Windows）</a>
+        <a class="btn" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/yunshang-beta-installer.exe" target="blank" data-beta-download="1">⬇ 下载最新版 v0.0.1.3（Windows）</a>
         <a class="btn ghost" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/yunshang-beta-stable-installer.exe" target="blank" data-beta-stable-download="1" style="color:#15803d;border-color:#86efac;background:#f0fff4;">🛡 下载稳定版安装器（跟随 v0.0.1）</a>
       </div>
       
@@ -250,14 +250,12 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
       <h2>版本更新</h2>
     </div>
     <div class="cl-card">
-            <h3>📝 更新日志 v0.0.1.2 (2026-12-23)</h3>
-            <p>• 网页配置与操作录制美化：统一浅蓝卡片、胶囊页签与醒目的「看演示」按钮，演示聚焦「标记网页元素」一步。</p>
-            <p>• 选区标点 HTML 动图：单题、多题、向导页与改卷网站操作条全部换成纯 HTML 动图，演示切题、拖拽框选（含题号）、横线左端下方标点与错误示范，支持展开与收起。</p>
-            <p>• 标签页内容卡片统一：工作台、题目管理、API 管理、结果检查等页统一浅蓝底白卡片与圆角按钮；仅工作台保留 1/2 步骤角标。</p>
-            <p>• 站点管理与全局网址：支持保存、切换与删除改卷站点，连接改卷网站时优先读取全局网址。</p>
-            <p>• 单题高级录制与回写：新增扫描页面候选、网址回显、元素池同步；回写分数接入操作录制三态安全闸（仅已录且已验证才写总分）。</p>
-            <p>• 判分复用留档图修复：判定记录改为独立截图快照，历史回看不再重复显示同一张。</p>
-            <p>• 新平台兼容：blob 临时图片兜底、容器穿透抓图、浮层按钮防御与端口兼容修复。</p>
+            <h3>📝 更新日志 v0.0.1.3 (2026-12-23)</h3>
+            <p>• 识别评分标准具体化：计算题、作图题采分点不再输出「公式正确」等模板词，改为具体公式、代入数值与结果；答案字段保留真实最终结果。</p>
+            <p>• 题干进入判分提示词：多题正式判分与直接评分均喂入题干和真实最终答案，按点空不再被占位符顶掉。</p>
+            <p>• 按点空空数修复：直接评分路径空数改为 multi 键数，不再误取第一个空的内容长度；按点空不再静默丢空。</p>
+            <p>• 题目管理按点空显示真实答案：保存与发送路径保留识别出的最终答案，判分与复核都能看到答案。</p>
+            <p>• 七个站点规则预填更新：同步云阅卷、七天网络、好分数、组卷网等 5plus1 适配器实盘结构说明，站点管理内容更完整。</p>
             <p>• 当前为测试阶段，全部功能开放免费使用；体验版仅对单题数量设有基础限制</p>
         </div>
   </div>
