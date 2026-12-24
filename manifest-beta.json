@@ -1,9 +1,9 @@
 {
     "latest": {
-        "version": "0.0.1.3",
-        "tag": "v0.0.1.3",
-        "release_date": "2026-12-23",
-        "changelog": "• 识别评分标准具体化：计算题、作图题采分点不再输出「公式正确」等模板词，改为具体公式、代入数值与结果；答案字段保留真实最终结果。\n• 题干进入判分提示词：多题正式判分与直接评分均喂入题干和真实最终答案，按点空不再被占位符顶掉。\n• 按点空空数修复：直接评分路径空数改为 multi 键数，不再误取第一个空的内容长度；按点空不再静默丢空。\n• 题目管理按点空显示真实答案：保存与发送路径保留识别出的最终答案，判分与复核都能看到答案。\n• 七个站点规则预填更新：同步云阅卷、七天网络、好分数、组卷网等 5plus1 适配器实盘结构说明，站点管理内容更完整。"
+        "version": "0.0.1.4",
+        "tag": "v0.0.1.4",
+        "release_date": "2026-12-24",
+        "changelog": "• 单题「回改工作台」：新增「🚀 进入回改工作台」入口，按答题卡集中查看判分复用与人工改分清单，提供手写字迹墨迹统计（疑似空白卷 / 墨迹多却 0 分）、回写状态落盘、语音播报，支持按真实排序 Enter / 空格确认与 Backspace 撤销。\n• 判分复用提示词加固：明确要求不得抄写标准答案，减少复用判分时的答案直抄偏差；单题补「上一张」录制动作支持（内测版操作录制仍保持三项精简口径）。\n• 网页配置「保存 / 导入」恢复：在共用设置新增「配置保存与导入」卡片，「💾 保存到网站配置」与「📂 导入」重新可见可用；判断依据页签、判断依据清单与判断录制页签继续保持隐藏。\n• 既有口径不变：内测版裁剪、题量卡口、网页配置与标签页浅蓝美化、选区标点 HTML 动图均保持不变。"
     },
     "history": {
         "v0.0.1": {
@@ -68,6 +68,28 @@
                     "filename": "config-0.0.1.3.zip",
                     "tag": "v0.0.1.3",
                     "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1.3/config-0.0.1.3.zip",
+                    "size": 4705
+                }
+            }
+        },
+        "v0.0.1.4": {
+            "files": {
+                "app": {
+                    "filename": "app-core-0.0.1.4.zip",
+                    "tag": "v0.0.1.4",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1.4/app-core-0.0.1.4.zip",
+                    "size": 14306886
+                },
+                "runtime": {
+                    "filename": "runtime-static-0.0.1.zip",
+                    "tag": "v0.0.1",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1/runtime-static-0.0.1.zip",
+                    "size": 284086724
+                },
+                "config": {
+                    "filename": "config-0.0.1.4.zip",
+                    "tag": "v0.0.1.4",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1.4/config-0.0.1.4.zip",
                     "size": 4705
                 }
             }
