@@ -1,9 +1,9 @@
 {
     "latest": {
-        "version": "0.0.1.4",
-        "tag": "v0.0.1.4",
-        "release_date": "2026-12-24",
-        "changelog": "• 单题「回改工作台」：新增「🚀 进入回改工作台」入口，按答题卡集中查看判分复用与人工改分清单，提供手写字迹墨迹统计（疑似空白卷 / 墨迹多却 0 分）、回写状态落盘、语音播报，支持按真实排序 Enter / 空格确认与 Backspace 撤销。\n• 判分复用提示词加固：明确要求不得抄写标准答案，减少复用判分时的答案直抄偏差；单题补「上一张」录制动作支持（内测版操作录制仍保持三项精简口径）。\n• 网页配置「保存 / 导入」恢复：在共用设置新增「配置保存与导入」卡片，「💾 保存到网站配置」与「📂 导入」重新可见可用；判断依据页签、判断依据清单与判断录制页签继续保持隐藏。\n• 既有口径不变：内测版裁剪、题量卡口、网页配置与标签页浅蓝美化、选区标点 HTML 动图均保持不变。"
+        "version": "0.0.1.5",
+        "tag": "v0.0.1.5",
+        "release_date": "2026-12-29",
+        "changelog": "• 登录页新增体验账号引导：账号密码表单下方提示「内测体验账号与密码请到内测版官网查看」，直达 `index-beta.html`（不预填账号密码，不做自动登录）。\n• 官网地址统一指向内测版：登录页引导、安装器注册表「官网」链接、卸载器 reinstall 提示均从 Pages 根目录（即内测尝鲜版 v1.6.4 官网）改为 `index-beta.html`（本内测版 v0.0.1.5 官网），避免误下载尝鲜版安装器。\n• 既有口径不变：内测版裁剪、题量卡口、网页配置与标签页浅蓝美化、选区标点 HTML 动图、回改工作台与配置保存/导入均保持不变。"
     },
     "history": {
         "v0.0.1": {
@@ -11,19 +11,19 @@
                 "app": {
                     "filename": "app-core-0.0.1.zip",
                     "tag": "v0.0.1",
-                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1/app-core-0.0.1.zip",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1/app-core-0.0.1.zip",
                     "size": 14243692
                 },
                 "runtime": {
                     "filename": "runtime-static-0.0.1.zip",
                     "tag": "v0.0.1",
-                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1/runtime-static-0.0.1.zip",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1/runtime-static-0.0.1.zip",
                     "size": 284086724
                 },
                 "config": {
                     "filename": "config-0.0.1.zip",
                     "tag": "v0.0.1",
-                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1/config-0.0.1.zip",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1/config-0.0.1.zip",
                     "size": 4274
                 }
             }
@@ -33,19 +33,19 @@
                 "app": {
                     "filename": "app-core-0.0.1.2.zip",
                     "tag": "v0.0.1.2",
-                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1.2/app-core-0.0.1.2.zip",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1.2/app-core-0.0.1.2.zip",
                     "size": 14281548
                 },
                 "runtime": {
                     "filename": "runtime-static-0.0.1.zip",
                     "tag": "v0.0.1",
-                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1/runtime-static-0.0.1.zip",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1/runtime-static-0.0.1.zip",
                     "size": 284086724
                 },
                 "config": {
                     "filename": "config-0.0.1.2.zip",
                     "tag": "v0.0.1.2",
-                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1.2/config-0.0.1.2.zip",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1.2/config-0.0.1.2.zip",
                     "size": 4705
                 }
             }
@@ -55,19 +55,19 @@
                 "app": {
                     "filename": "app-core-0.0.1.3.zip",
                     "tag": "v0.0.1.3",
-                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1.3/app-core-0.0.1.3.zip",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1.3/app-core-0.0.1.3.zip",
                     "size": 14283938
                 },
                 "runtime": {
                     "filename": "runtime-static-0.0.1.zip",
                     "tag": "v0.0.1",
-                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1/runtime-static-0.0.1.zip",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1/runtime-static-0.0.1.zip",
                     "size": 284086724
                 },
                 "config": {
                     "filename": "config-0.0.1.3.zip",
                     "tag": "v0.0.1.3",
-                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1.3/config-0.0.1.3.zip",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1.3/config-0.0.1.3.zip",
                     "size": 4705
                 }
             }
@@ -77,8 +77,30 @@
                 "app": {
                     "filename": "app-core-0.0.1.4.zip",
                     "tag": "v0.0.1.4",
-                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1.4/app-core-0.0.1.4.zip",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1.4/app-core-0.0.1.4.zip",
                     "size": 14306886
+                },
+                "runtime": {
+                    "filename": "runtime-static-0.0.1.zip",
+                    "tag": "v0.0.1",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1/runtime-static-0.0.1.zip",
+                    "size": 284086724
+                },
+                "config": {
+                    "filename": "config-0.0.1.4.zip",
+                    "tag": "v0.0.1.4",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v0.0.1.4/config-0.0.1.4.zip",
+                    "size": 4705
+                }
+            }
+        },
+        "v0.0.1.5": {
+            "files": {
+                "app": {
+                    "filename": "app-core-0.0.1.5.zip",
+                    "tag": "v0.0.1.5",
+                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1.5/app-core-0.0.1.5.zip",
+                    "size": 14307146
                 },
                 "runtime": {
                     "filename": "runtime-static-0.0.1.zip",
@@ -87,9 +109,9 @@
                     "size": 284086724
                 },
                 "config": {
-                    "filename": "config-0.0.1.4.zip",
-                    "tag": "v0.0.1.4",
-                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1.4/config-0.0.1.4.zip",
+                    "filename": "config-0.0.1.5.zip",
+                    "tag": "v0.0.1.5",
+                    "url": "https://gitcode.com/justyun196/yunshang-piyue-2027/releases/download/v0.0.1.5/config-0.0.1.5.zip",
                     "size": 4705
                 }
             }
