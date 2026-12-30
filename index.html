@@ -116,7 +116,7 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
       <a class="btn ghost" href="#down">看看它怎么工作 ↓</a>
     </div>
     <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center;">
-      <div class="ver">🚀 最新版本：v1.6.4 | 2026年12月23日发布</div>
+      <div class="ver">🚀 最新版本：v1.6.5 | 2026年12月30日发布</div>
       <div class="ver" style="color:#15803d;border-color:#86efac;background:#f0fff4;">🛡 稳定版本：v1.6.0.2 · 推荐正式使用</div>
     </div>
     <div id="down"></div>
@@ -167,7 +167,7 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
         <small>🛡 追求稳妥可先用页面顶部标注的稳定版；安装包分两种：最新版安装器（跟随更新）/ 稳定版安装器（自选版本、装好不更新）</small>
       </div>
             <div class="dl-btns" data-dl-buttons="1" style="display:flex;flex-direction:column;gap:12px;align-items:stretch;min-width:240px;">
-        <a class="btn" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/%E4%BA%91%E4%B8%8A%E6%89%B9%E9%98%85%E5%AE%89%E8%A3%85%E5%99%A8.exe" target="_blank">⬇ 下载最新版 v1.6.4</a>
+        <a class="btn" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/%E4%BA%91%E4%B8%8A%E6%89%B9%E9%98%85%E5%AE%89%E8%A3%85%E5%99%A8.exe" target="_blank">⬇ 下载最新版 v1.6.5</a>
         <a class="btn ghost" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/yunshang-stable-installer.exe" target="_blank" style="color:#15803d;border-color:#86efac;background:#f0fff4;">🛡 下载稳定版安装器（可选 v1.6.0.2 / v1.5.8.5 / v1.5.8.3 / v1.5.6）</a>
       </div>
       
@@ -250,12 +250,15 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
       <h2>版本更新</h2>
     </div>
     <div class="cl-card">
-                                                                                                                                                                                                                              <h3>📝 更新日志 v1.6.4 (2026-12-23)</h3>
-            <p>• 判断依据「站点管理」（本版重点）：高级录制里新增「📁 站点管理」，列出已录的全部站点配置（站点名、网址、已验证/已设置项数、大小、修改时间）；「使用」一键切站并同步改卷网址（点「连接」直接打开该站），「删除」只删选中的那一份。多题页与单题页各管各自的配置，互不干扰。</p>
-            <p>• 单题高级录制对标多题（本版重点）：从原来的一长页改为「共用设置 / 判断录制 / 操作录制」三页签；新增「🔍 扫描页面候选」（本地 DOM 分析，不调 AI，批量入池）；新增「元素池的引用情况」表（哪条依据、哪个操作用了这个元素一目了然）。</p>
-            <p>• 单题接入「回写分数」闭环：单题批改也能像多题一样，录一次分数框即按总分回写（支持小数）；录了未勾「已验证」或执行失败时主动停下提示，不再退回点击标点乱点。</p>
-            <p>• 改卷网址可自行设置：任意改卷平台都能填网址连接（不再写死），随配置保存、重启记住当前工作站点。</p>
-            <p>• 判分复用判定记录留档图：每条判定记录保留自己那次的截图快照，历史回看不再全部显示同一张。</p>
+                                                                                                                                                                                                                                          <h3>📝 更新日志 v1.6.5 (2026-12-30)</h3>
+            <p>• 本次更新 · v1.6.5</p>
+            <p>• 【多题批改 · 逐张改（串行）】</p>
+            <p>• 1. 新增「逐张改」主循环：截当前学生作答图 → AI 识别评分 → 立即把分数填进改卷网页并提交 → 网站自动切下一张；一题全班跑完再下一题。</p>
+            <p>• 2. 新增「↩ 回写改过的」：人工复核后只把改过分的学生重新提交，没改的只切页不填分。</p>
+            <p>• 3. 结果检查每题卡片显示「改过分待回写」名单与人数，和回写按钮同一套口径，不会出现名单与实际回写对不上。</p>
+            <p>• 【判分复用】</p>
+            <p>• 4. 「♻ 判定记录」可随时打开改分、每 2 秒自动刷新，保存立刻落盘。</p>
+            <p>• 5. 「♻ 判定记录」新增「清空」：清空当前题全部复用记录（不影响学生答案、分数与回写基线）。</p>
         </div>
   </div>
 </section>
