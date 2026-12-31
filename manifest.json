@@ -1,9 +1,9 @@
 {
     "latest": {
-        "version": "1.6.6",
-        "tag": "v1.6.6",
+        "version": "1.6.8",
+        "tag": "v1.6.8",
         "release_date": "2026-12-31",
-        "changelog": "• 根因：软件里点「立即更新」→ 主程序拉起 `云上批阅启动器.exe --update`，启动器是主程序的子进程、主程序在它的「祖先链」里；`update_guard.find_install_processes` 的「防自杀」逻辑把整条祖先链排除了 → 唯一该被结束的主程序反被跳过 → 下载完替换 exe 时仍被占用 → 报「主程序正在运行，已安排退出后自动更新」。另外旧代码用 `taskkill /T` 级联，就算把主程序列进去也会连启动器自己一起结束、更新当场中断。\n• 修复：\n• 沙盘 `test_updateguard_20261231.py` 5/5：模拟「主程序拉起启动器」结构——find 含父进程、remain 为空、模拟主程序被杀、启动器自己存活写完结果。\n• 生效：启动器随 app 包分发（1.6.6 起）；本次必须完整打包（主程序 + 启动器），不能只更新网页资源。"
+        "changelog": "• 人工复核页显示模式条插入「按墨迹量排序」按钮后，计数逻辑按下标 [3] 找「回看存疑」按钮——现在 [3] 是墨迹按钮，被错改成「回看存疑（N）」，页面出现两个存疑按钮。共 3 处（重渲染计数、开窗默认存疑视图、`switchDisplayMode` 同步高亮）全部改为按 onclick 属性找目标按钮，不再依赖按钮排列顺序。\n• 改动 `detail_legacy.js`（刷新页面/重开复核窗生效）；沙盘墨迹 23/23 + 磁盘对齐 8/8 复跑通过。\n• 现象：墨迹视图排序后，图片和学生对不上号（图对、卡片上的名字/号错）。\n• 根因：卡片编号用的是 `student._origStudentIndex || (index + 1)`，而 `_origStudentIndex` 全项目从未被赋过值——不排序时 index 就是原序号所以从未暴露；墨迹视图排序后 index 变了，名字跟着错位。\n• 修复：`displayByInk` 在排序前把每个学生的原始号钉住（`_origStudentIndex = i + 1`，仅未设时写）。分类/分数视图不受影响（它们直接用原始数组编号，已核实）。\n• 沙盘 `test_ink_20261231.py` 新增 C16（排序后学生号仍为原始号），29/29 过；磁盘对齐复跑 8/8。\n• 预检查按钮/逐空清单统一以「题目答案（标准答案）」为准：题目答案填了哪些空就出哪些按钮（题目答案整个没填时才回退用收集到的答案并集）。结果检查页与人工复核页同口径——收集数据里混进旧标点留下的\"幽灵空\"时不再出对应按钮，点了也不再弹「标准答案为空，无法进行检查」；「开始全部检查」也不会中途被幽灵空中断。\n• 结果检查页进页时先从磁盘重读各题数据再渲染（与人工复核开窗\"以磁盘最新为准\"同口径），两页显示不再因快照时点不同对不上；单题读盘失败保留内存值。"
     },
     "history": {
         "v1.0.3": {
@@ -830,6 +830,50 @@
                     "tag": "v1.6.6",
                     "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.6/config-1.6.6.zip",
                     "size": 3427
+                }
+            }
+        },
+        "v1.6.7": {
+            "files": {
+                "app": {
+                    "filename": "app-core-1.6.7.zip",
+                    "tag": "v1.6.7",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.7/app-core-1.6.7.zip",
+                    "size": 34444113
+                },
+                "runtime": {
+                    "filename": "runtime-static-1.6.3.zip",
+                    "tag": "v1.6.3",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.3/runtime-static-1.6.3.zip",
+                    "size": 284088146
+                },
+                "config": {
+                    "filename": "config-1.6.7.zip",
+                    "tag": "v1.6.7",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.7/config-1.6.7.zip",
+                    "size": 3525
+                }
+            }
+        },
+        "v1.6.8": {
+            "files": {
+                "app": {
+                    "filename": "app-core-1.6.8.zip",
+                    "tag": "v1.6.8",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.8/app-core-1.6.8.zip",
+                    "size": 34461265
+                },
+                "runtime": {
+                    "filename": "runtime-static-1.6.3.zip",
+                    "tag": "v1.6.3",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.3/runtime-static-1.6.3.zip",
+                    "size": 284088146
+                },
+                "config": {
+                    "filename": "config-1.6.8.zip",
+                    "tag": "v1.6.8",
+                    "url": "https://gitcode.com/justyun196/smart-grading-system/releases/download/v1.6.8/config-1.6.8.zip",
+                    "size": 3525
                 }
             }
         }
