@@ -116,7 +116,7 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
       <a class="btn ghost" href="#down">看看它怎么工作 ↓</a>
     </div>
     <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center;">
-      <div class="ver">🚀 最新版本：v1.6.7 | 2026年12月31日发布</div>
+      <div class="ver">🚀 最新版本：v1.6.8 | 2026年12月31日发布</div>
       <div class="ver" style="color:#15803d;border-color:#86efac;background:#f0fff4;">🛡 稳定版本：v1.6.0.2 · 推荐正式使用</div>
     </div>
     <div id="down"></div>
@@ -167,7 +167,7 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
         <small>🛡 追求稳妥可先用页面顶部标注的稳定版；安装包分两种：最新版安装器（跟随更新）/ 稳定版安装器（自选版本、装好不更新）</small>
       </div>
             <div class="dl-btns" data-dl-buttons="1" style="display:flex;flex-direction:column;gap:12px;align-items:stretch;min-width:240px;">
-        <a class="btn" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/%E4%BA%91%E4%B8%8A%E6%89%B9%E9%98%85%E5%AE%89%E8%A3%85%E5%99%A8.exe" target="_blank">⬇ 下载最新版 v1.6.7</a>
+        <a class="btn" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/%E4%BA%91%E4%B8%8A%E6%89%B9%E9%98%85%E5%AE%89%E8%A3%85%E5%99%A8.exe" target="_blank">⬇ 下载最新版 v1.6.8</a>
         <a class="btn ghost" href="https://gitcode.com/justyun196/smart-grading-system/releases/download/installer/yunshang-stable-installer.exe" target="_blank" style="color:#15803d;border-color:#86efac;background:#f0fff4;">🛡 下载稳定版安装器（可选 v1.6.0.2 / v1.5.8.5 / v1.5.8.3 / v1.5.6）</a>
       </div>
       
@@ -250,15 +250,25 @@ footer .gw span{display:inline-block;border:1px solid #37474F;border-radius:6px;
       <h2>版本更新</h2>
     </div>
     <div class="cl-card">
-                                                                                                                                                                                                                                                                  <h3>📝 更新日志 v1.6.7 (2026-12-31)</h3>
-            <p>• 本次更新 · v1.6.7</p>
-            <p>• 1. 判断预录被共享池脱敏改坏的两处已修（配合共享池里的老配置就能跑）：</p>
-            <p>• · 「回写分数」的输入值被脱敏成了「×」→ 改回分数占位符（程序里也加了兜底：值不是占位符就按分数走）；</p>
-            <p>• · 分数框的「激活位置」改回可命中的写法并真正下发到步骤（之前一直没生效，会出现分数框只读、分数打不进去）。</p>
-            <p>• 2. 提交后切下一个学生不再白等约 2 秒：判断依据里录了「是否切换到下一张 / 是否切换到下一题组」的，提交后读数一变就立刻继续；没录的才按时间兜底。</p>
-            <p>• 3. 「改卷监视」的「当前分数」一行：新卷（默认模式还没打分）读到空不再标红，改为灰字「新卷尚未打分，无分数属正常」。</p>
-            <p>• 4. 「显示0.5分」开关的判断日志不再误报「不符合基准」。</p>
-            <p>• 更新方式：完全退出软件后重新打开，或点「立即更新」。</p>
+                                                                                                                                                                                                                                                                              <h3>📝 更新日志 v1.6.8 (2026-12-31)</h3>
+            <p>• 本次更新 · v1.6.8
+
+1. 修复自动回写时「打总分失败，已停止（防错分）」：改卷网站的分数框是「点一下激活、再点一下就取消」的开关式，软件此前激活后又多点了一下，把刚激活的框点回只读、分数打不进去。现在输入前先查分数框状态——已可写就不再点击，直接全选+键盘输入；未激活才点一下激活。操作录制回写路径同样修正。
+2. 分数框前置激活条件化：已经激活（可写）就不再多点一下，也不再多等 0.4 秒；顺带修了探测「容器」时可能点错别的框的问题（之前激活点了却没生效的根因）。
+3. 墨迹比对正式可用（数据全程本机，不参与判分，只做人工提示）：
+   · 同题相对比较：同一题全班截图一起算，墨迹不足同题中位数一半标「墨迹偏少」、几乎为零标「空白卷?」；
+   · 人工复核页测「整题手写墨迹」：整题作答带取并集、每生一个数；印刷横线/红色标注/全班共性像素（≥80%）剔除，只算手写，空卷与写了的能明显分开；徽章按同题中位数相对判定；
+   · 人工复核页新增「墨迹量 少→多 / 多→少」排序视图（默认仍按答题卡顺序）：切换后全班按墨迹排序（再点一次按钮切逆序），卡片直接显示整张答题卡的小图；
+   · 空白?/墨迹少 徽章和「墨 X%」放在图片正下方一行小条，不再压在截图上挡图（墨迹视图里徽章与比例并排在这行）；
+   · 修正墨迹排序后「图片和学生对不上号」（卡片编号始终是原答题卡序号）；
+   · 结果检查页每题卡下方点名「空白卷?/墨迹偏少」学生名单；
+   · 学生截图左上角徽章照旧，悬停可看占比与同空中位数。
+4. 预检查按钮与逐空清单统一以「题目答案（标准答案）」为准：题目答案填了哪些空就出哪些按钮，收集数据里的旧"幽灵空"不再出按钮、点了也不再弹「标准答案为空」；结果检查页进页改为先从磁盘重读再渲染，与人工复核开窗同口径，两页显示对得上；顺带修复回写完成后按空统计不刷新的存量问题。
+5. 修复人工复核页出现两个「回看存疑」按钮的显示错乱。
+6. 修复主观题核对台（一屏核对，按类改分）「改分比总分还多」：只有整题分、没有逐点分数的题，原来把整题分塞给每个采分点（2 分题 2 个点 → 每点 2/1、总分 4/2）。现在按 AI 判定优先级把整题分拆到各采分点、每点不超过该点满分（满分生 1/1+1/1=2/2）。
+
+更新方式：完全退出软件后重新打开，或点「立即更新」。
+</p>
         </div>
   </div>
 </section>
